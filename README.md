@@ -4,10 +4,7 @@
 
 > Find the inputs that make your agent spend $500 to answer a $0.05 question. A fuzzer for economic failure: it hunts the prompts, tool-call loops, and context explosions that blow up your bill, and gates CI on spend regressions.
 
-<!-- TODO: demo GIF — a benign input running an agent's bill from 5¢ to $5, then costbomb finding it -->
-<p align="center"><em>▶ demo GIF coming — costbomb automatically finding the input that runs the bill from 5¢ to $5</em></p>
-
-> **Status:** 🚧 `v0.2` in progress. `costbomb-core` is implemented and runnable standalone (below). It ships first *inside* [stampede](https://github.com/swarmproof/stampede)'s `adversarial:economic` cohort (the embedded path), and this repo is the standalone extract. See [Two launches, one codebase](#two-launches-one-codebase).
+> **Status:** `v0.2` in active development — `costbomb-core` is implemented and runnable standalone (see Quickstart below).
 
 ---
 
@@ -171,17 +168,14 @@ ruff check src tests
 
 ## Part of the Swarm Proof toolkit
 
-*Trust infrastructure for the agent economy — seven projects, one thesis.*
+*Open-source reliability infrastructure for autonomous AI agents.*
 
 | Project | What it does |
 |---------|--------------|
-| [stampede](https://github.com/swarmproof/stampede) | Point a herd of realistic agents at your system before real ones arrive |
-| [mockworld](https://github.com/swarmproof/mockworld) | A synthetic internet for agents — fake Stripe, Gmail, exchange, instantly |
-| [mcp-probe](https://github.com/swarmproof/mcp-probe) | The CI quality suite for MCP servers — lint, contract-test, benchmark, load |
-| **costbomb** ← *you are here* | Denial-of-wallet fuzzing — find the inputs that make your agent spend $500 |
-| [exactly-once](https://github.com/swarmproof/exactly-once) | Idempotency middleware so agent side-effects fire once |
-| [agent-postmortems](https://github.com/swarmproof/agent-postmortems) | A structured incident database + post-mortem standard for agent failures |
-| [awesome-agent-reliability](https://github.com/swarmproof/awesome-agent-reliability) | The curated map of the field |
+| **costbomb** ← *you are here* | Denial-of-wallet fuzzing — find inputs that blow up token spend and gate CI on cost regressions |
+| [exactly-once](https://github.com/swarmproof/exactly-once) | Idempotency middleware so agent side-effects execute at most once |
+| [agent-postmortems](https://github.com/swarmproof/agent-postmortems) | Structured public database of AI-agent failures and open reporting schema |
+| [awesome-agent-reliability](https://github.com/swarmproof/awesome-agent-reliability) | Reliability engineering for autonomous AI agents: evaluating, stress-testing, recovering, and hardening production systems |
 
 ## License
 
