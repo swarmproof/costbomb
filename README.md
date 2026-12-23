@@ -168,6 +168,8 @@ ruff check src tests
 
 ## Part of the Swarm Proof toolkit
 
+[Official Swarm Proof website](https://swarm-proof.com/) — explore the broader agent-reliability ecosystem.
+
 *Open-source reliability infrastructure for autonomous AI agents.*
 
 | Project | What it does |
