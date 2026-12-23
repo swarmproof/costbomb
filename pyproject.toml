@@ -63,7 +63,7 @@ dev = [
 costbomb = "costbomb.cli:app"
 
 [project.urls]
-Homepage = "https://github.com/swarmproof/costbomb"
+Homepage = "https://swarm-proof.com/"
 Repository = "https://github.com/swarmproof/costbomb"
 Issues = "https://github.com/swarmproof/costbomb/issues"
 
